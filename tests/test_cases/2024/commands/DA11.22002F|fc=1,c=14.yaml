@@ -6,3 +6,11 @@ test_cases:
 - expected_values:
     CORVETTE_FLI: 85.4902
   response: 142AF1110462002FDA
+- expected_values:
+    CORVETTE_FLI: 48.62745
+  response: 18DAF1110462002F7C
+- expected_values:
+    CORVETTE_FLI: 52.15686
+  response: |-
+    22002F1
+    142AF1110462002F85
