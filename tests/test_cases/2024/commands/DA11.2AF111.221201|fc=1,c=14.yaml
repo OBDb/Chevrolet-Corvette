@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.221201|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_MIS_HISTORY_1_V2: 5
+  response: 142AF111056212010005
