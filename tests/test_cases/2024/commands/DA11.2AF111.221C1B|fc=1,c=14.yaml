@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.221C1B|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 248
+  response: 142AF11104621C1B3E

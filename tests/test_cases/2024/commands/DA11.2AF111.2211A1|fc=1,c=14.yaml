@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.2211A1|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_RUNTM_V2: 57
+  response: 142AF111056211A10039

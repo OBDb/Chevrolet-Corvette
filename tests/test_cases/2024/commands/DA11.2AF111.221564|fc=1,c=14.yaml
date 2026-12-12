@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.221564|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 56.56
+  response: 142AF111046215641C
