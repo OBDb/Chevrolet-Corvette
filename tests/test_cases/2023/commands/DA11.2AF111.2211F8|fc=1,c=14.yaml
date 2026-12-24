@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CORVETTE_MIS_HISTORY_5_V2: 0
   response: 142AF111056211F80000
+- expected_values:
+    CORVETTE_MIS_HISTORY_5_V2: 1
+  response: 142AF111056211F80001

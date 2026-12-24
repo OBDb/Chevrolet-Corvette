@@ -1,5 +1,8 @@
 command_id: DA40.40.224149
 test_cases:
 - expected_values:
+    CORVETTE_EVSE_PILOT_C: 38.4
+  response: 18DAF140056241490180
+- expected_values:
     CORVETTE_EVSE_PILOT_C: 38.8
   response: 18DAF140056241490184

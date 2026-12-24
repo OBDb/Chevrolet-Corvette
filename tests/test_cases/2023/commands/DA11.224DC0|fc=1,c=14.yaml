@@ -1,5 +1,8 @@
 command_id: DA11.224DC0|fc=1,c=14
 test_cases:
 - expected_values:
+    CORVETTE_EOL: 80
+  response: 142AF11104624DC0CC
+- expected_values:
     CORVETTE_EOL: 80.39216
   response: 142AF11104624DC0CD

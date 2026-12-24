@@ -6,3 +6,27 @@ test_cases:
 - expected_values:
     CORVETTE_FUEL_RATE: 2.15
   response: 142AF1110562005E002B
+- expected_values:
+    CORVETTE_FUEL_RATE: 2.45
+  response: 142AF1110562005E0031
+- expected_values:
+    CORVETTE_FUEL_RATE: 2.6
+  response: 142AF1110562005E0034
+- expected_values:
+    CORVETTE_FUEL_RATE: 3.45
+  response: 142AF1110562005E0045
+- expected_values:
+    CORVETTE_FUEL_RATE: 4.6
+  response: 142AF1110562005E005C
+- expected_values:
+    CORVETTE_FUEL_RATE: 5.65
+  response: 142AF1110562005E0071
+- expected_values:
+    CORVETTE_FUEL_RATE: 8.55
+  response: 142AF1110562005E00AB
+- expected_values:
+    CORVETTE_FUEL_RATE: 10.25
+  response: 142AF1110562005E00CD
+- expected_values:
+    CORVETTE_FUEL_RATE: 11.25
+  response: 142AF1110562005E00E1

@@ -1,8 +1,11 @@
 command_id: DA28.224C2D|fc=1,c=14
 test_cases:
 - expected_values:
-    CORVETTE_STEER_ANGLE: 1.342
-  response: 142AF12805624C2D003D
+    CORVETTE_STEER_ANGLE: 0.726
+  response: 142AF12805624C2D0021
 - expected_values:
-    CORVETTE_STEER_ANGLE: 1.672
-  response: 142AF12805624C2D004C
+    CORVETTE_STEER_ANGLE: -423.478
+  response: 142AF12805624C2DB4CF
+- expected_values:
+    CORVETTE_STEER_ANGLE: -2.948
+  response: 142AF12805624C2DFF7A

@@ -1,6 +1,27 @@
 command_id: DA11.2AF111.221154|fc=1,c=14
 test_cases:
 - expected_values:
+    CORVETTE_EOT_CALC_V2: 72
+  response: 142AF1110462115470
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 73
+  response: 142AF1110462115471
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 74
+  response: 142AF1110462115472
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 75
+  response: 142AF1110462115473
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 76
+  response: 142AF1110462115474
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 77
+  response: 142AF1110462115475
+- expected_values:
+    CORVETTE_EOT_CALC_V2: 78
+  response: 142AF1110462115476
+- expected_values:
     CORVETTE_EOT_CALC_V2: 79
   response: 142AF1110462115477
 - expected_values:

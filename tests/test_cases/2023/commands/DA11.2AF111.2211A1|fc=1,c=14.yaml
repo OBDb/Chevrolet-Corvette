@@ -4,20 +4,8 @@ test_cases:
     CORVETTE_RUNTM_V2: 0
   response: 142AF111056211A10000
 - expected_values:
-    CORVETTE_RUNTM_V2: 939
-  response: 142AF111056211A103AB
-- expected_values:
-    CORVETTE_RUNTM_V2: 989
-  response: 142AF111056211A103DD
+    CORVETTE_RUNTM_V2: 236
+  response: 142AF111056211A100EC
 - expected_values:
     CORVETTE_RUNTM_V2: 1037
   response: 142AF111056211A1040D
-- expected_values:
-    CORVETTE_RUNTM_V2: 1085
-  response: 142AF111056211A1043D
-- expected_values:
-    CORVETTE_RUNTM_V2: 1129
-  response: 142AF111056211A10469
-- expected_values:
-    CORVETTE_RUNTM_V2: 1166
-  response: 142AF111056211A1048E

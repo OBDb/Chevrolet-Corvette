@@ -4,5 +4,8 @@ test_cases:
     CORVETTE_HVBAT_T_B: 0
   response: 18DAF140056241240000
 - expected_values:
+    CORVETTE_HVBAT_T_B: 14.0625
+  response: 18DAF1400562412401C2
+- expected_values:
     CORVETTE_HVBAT_T_B: 32.75
   response: 18DAF140056241240418

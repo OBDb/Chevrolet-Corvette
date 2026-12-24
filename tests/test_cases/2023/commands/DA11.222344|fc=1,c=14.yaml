@@ -4,17 +4,5 @@ test_cases:
     CORVETTE_EO_AP: 96
   response: 142AF1110462234418
 - expected_values:
-    CORVETTE_EO_AP: 288
-  response: 142AF1110462234448
-- expected_values:
-    CORVETTE_EO_AP: 296
-  response: 142AF111046223444A
-- expected_values:
-    CORVETTE_EO_AP: 300
-  response: 142AF111046223444B
-- expected_values:
-    CORVETTE_EO_AP: 304
-  response: 142AF111046223444C
-- expected_values:
-    CORVETTE_EO_AP: 316
-  response: 142AF111046223444F
+    CORVETTE_EO_AP: 476
+  response: 142AF1110462234477
