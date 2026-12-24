@@ -12,3 +12,18 @@ test_cases:
 - expected_values:
     CORVETTE_EOP_CALC_V2: 204
   response: 142AF11104621C1B33
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 228
+  response: 142AF11104621C1B39
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 232
+  response: 142AF11104621C1B3A
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 236
+  response: 142AF11104621C1B3B
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 244
+  response: 142AF11104621C1B3D
+- expected_values:
+    CORVETTE_EOP_CALC_V2: 388
+  response: 142AF11104621C1B61

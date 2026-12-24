@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     CORVETTE_LAT_G: 0.00637
   response: 142AF12805624C2F0004
+- expected_values:
+    CORVETTE_LAT_G: 0.01274
+  response: 142AF12805624C2F0008
+- expected_values:
+    CORVETTE_LAT_G: 0.01911
+  response: 142AF12805624C2F000C
+- expected_values:
+    CORVETTE_LAT_G: 0.02548
+  response: 142AF12805624C2F0010
+- expected_values:
+    CORVETTE_LAT_G: 0.05734
+  response: 142AF12805624C2F0024
+- expected_values:
+    CORVETTE_LAT_G: 0.09557
+  response: 142AF12805624C2F003C
+- expected_values:
+    CORVETTE_LAT_G: -0.07645
+  response: 142AF12805624C2FFFD0
+- expected_values:
+    CORVETTE_LAT_G: -0.01274
+  response: 142AF12805624C2FFFF8

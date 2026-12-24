@@ -4,8 +4,5 @@ test_cases:
     CORVETTE_TFT: 57
   response: 142AF1180462194061
 - expected_values:
-    CORVETTE_TFT: 58
-  response: 142AF1180462194062
-- expected_values:
-    CORVETTE_TFT: 59
-  response: 142AF1180462194063
+    CORVETTE_TFT: 68
+  response: 142AF118046219406C
