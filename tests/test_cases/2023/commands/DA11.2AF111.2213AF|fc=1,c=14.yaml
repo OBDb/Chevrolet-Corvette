@@ -1,0 +1,17 @@
+command_id: DA11.2AF111.2213AF|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_COOLING_FAN_MOTOR_CMD_V2: 0
+  response: 142AF111046213AF00
+- expected_values:
+    CORVETTE_COOLING_FAN_MOTOR_CMD_V2: 3.52941
+  response: 142AF111046213AF09
+- expected_values:
+    CORVETTE_COOLING_FAN_MOTOR_CMD_V2: 9.80392
+  response: 142AF111046213AF19
+- expected_values:
+    CORVETTE_COOLING_FAN_MOTOR_CMD_V2: 10.58824
+  response: 142AF111046213AF1B
+- expected_values:
+    CORVETTE_COOLING_FAN_MOTOR_CMD_V2: 14.90196
+  response: 142AF111046213AF26

@@ -1,0 +1,11 @@
+command_id: DA11.22002F|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_FLI: 12.94118
+  response: 142AF1110462002F21
+- expected_values:
+    CORVETTE_FLI: 13.72549
+  response: 142AF1110462002F23
+- expected_values:
+    CORVETTE_FLI: 14.5098
+  response: 142AF1110462002F25

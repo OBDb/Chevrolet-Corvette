@@ -1,0 +1,8 @@
+command_id: DA40.40.224127
+test_cases:
+- expected_values:
+    CORVETTE_HVBAT_T_A: 6.90625
+  response: 18DAF1400562412700DD
+- expected_values:
+    CORVETTE_HVBAT_T_A: 32.75
+  response: 18DAF140056241270418

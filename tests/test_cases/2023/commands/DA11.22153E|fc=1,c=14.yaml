@@ -1,0 +1,17 @@
+command_id: DA11.22153E|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_EOT: 73
+  response: 142AF1110462153E71
+- expected_values:
+    CORVETTE_EOT: 74
+  response: 142AF1110462153E72
+- expected_values:
+    CORVETTE_EOT: 75
+  response: 142AF1110462153E73
+- expected_values:
+    CORVETTE_EOT: 76
+  response: 142AF1110462153E74
+- expected_values:
+    CORVETTE_EOT: 77
+  response: 142AF1110462153E75
