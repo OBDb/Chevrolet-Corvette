@@ -1,0 +1,11 @@
+command_id: DA40.40.2240E5
+test_cases:
+- expected_values:
+    CORVETTE_HVBAT_COOL_T1: 42.1875
+  response: 18DAF140056240E50546
+- expected_values:
+    CORVETTE_HVBAT_COOL_T1: 42.5
+  response: 18DAF140056240E50550
+- expected_values:
+    CORVETTE_HVBAT_COOL_T1: 42.8125
+  response: 18DAF140056240E5055A

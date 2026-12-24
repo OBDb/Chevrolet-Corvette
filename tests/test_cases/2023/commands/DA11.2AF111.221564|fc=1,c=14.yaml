@@ -1,0 +1,20 @@
+command_id: DA11.2AF111.221564|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 127.26
+  response: 142AF111046215643F
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 133.32
+  response: 142AF1110462156442
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 135.34
+  response: 142AF1110462156443
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 137.36
+  response: 142AF1110462156444
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 155.54
+  response: 142AF111046215644D
+- expected_values:
+    CORVETTE_AC_HIGH_SIDE_P_V2: 165.64
+  response: 142AF1110462156452

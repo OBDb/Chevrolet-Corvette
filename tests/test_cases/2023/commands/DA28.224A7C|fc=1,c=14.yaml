@@ -1,0 +1,17 @@
+command_id: DA28.224A7C|fc=1,c=14
+test_cases:
+- expected_values:
+    CORVETTE_BP: 0
+  response: 142AF12804624A7C0A
+- expected_values:
+    CORVETTE_BP: 100
+  response: 142AF12804624A7C0B
+- expected_values:
+    CORVETTE_BP: 2800
+  response: 142AF12804624A7C26
+- expected_values:
+    CORVETTE_BP: 3200
+  response: 142AF12804624A7C2A
+- expected_values:
+    CORVETTE_BP: 3300
+  response: 142AF12804624A7C2B
