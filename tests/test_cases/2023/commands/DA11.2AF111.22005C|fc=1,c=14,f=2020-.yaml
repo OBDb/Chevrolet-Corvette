@@ -1,23 +1,8 @@
 command_id: DA11.2AF111.22005C|fc=1,c=14,f=2020-
 test_cases:
 - expected_values:
-    CORVETTE_EOT_DA11_2_2: 69
-  response: 142AF1110462005C6D
+    CORVETTE_EOT_DA11_2_2: 19
+  response: 142AF1110462005C3B
 - expected_values:
-    CORVETTE_EOT_DA11_2_2: 70
-  response: 142AF1110462005C6E
-- expected_values:
-    CORVETTE_EOT_DA11_2_2: 72
-  response: 142AF1110462005C70
-- expected_values:
-    CORVETTE_EOT_DA11_2_2: 73
-  response: 142AF1110462005C71
-- expected_values:
-    CORVETTE_EOT_DA11_2_2: 74
-  response: 142AF1110462005C72
-- expected_values:
-    CORVETTE_EOT_DA11_2_2: 75
-  response: 142AF1110462005C73
-- expected_values:
-    CORVETTE_EOT_DA11_2_2: 77
-  response: 142AF1110462005C75
+    CORVETTE_EOT_DA11_2_2: 78
+  response: 142AF1110462005C76
