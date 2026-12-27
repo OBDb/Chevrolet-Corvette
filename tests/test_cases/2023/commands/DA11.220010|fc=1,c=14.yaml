@@ -4,8 +4,8 @@ test_cases:
     CORVETTE_MAF: 0
   response: 142AF111056200100000
 - expected_values:
-    CORVETTE_MAF: 15.23
-  response: 142AF1110562001005F3
+    CORVETTE_MAF: 17.81
+  response: 142AF1110562001006F5
 - expected_values:
-    CORVETTE_MAF: 28.42
-  response: 142AF111056200100B1A
+    CORVETTE_MAF: 35
+  response: 142AF111056200100DAC
